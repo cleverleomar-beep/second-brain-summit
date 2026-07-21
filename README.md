@@ -24,7 +24,9 @@ The generated PRD gives you (or your coding agent) a step-by-step blueprint for 
 
 No manual commands. From inside your own project (this can be a blank folder if you're starting your second brain from scratch), ask your coding agent (Claude Code) to fetch the skill for you - just paste this prompt:
 
-> Clone https://github.com/coleam00/second-brain-summit into a folder right next to our current project, then bring its `create-second-brain-prd` skill into `.claude/skills/` in our current working directory so it's available here.
+```text
+Clone https://github.com/coleam00/second-brain-summit into a folder right next to our current project, then bring its create-second-brain-prd skill into .claude/skills/ in our current working directory so it's available here.
+```
 
 The agent clones the repo alongside your project and drops the skill into `.claude/skills/create-second-brain-prd/`. That's the whole install.
 
