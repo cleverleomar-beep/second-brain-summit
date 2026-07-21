@@ -22,7 +22,7 @@ The generated PRD gives you (or your coding agent) a step-by-step blueprint for 
 
 ### 1. Install the Skill
 
-No manual commands. From inside your own project, ask your coding agent (Claude Code) to fetch the skill for you - just paste this prompt:
+No manual commands. From inside your own project (this can be a blank folder if you're starting your second brain from scratch), ask your coding agent (Claude Code) to fetch the skill for you - just paste this prompt:
 
 > Clone https://github.com/coleam00/second-brain-summit into a folder right next to our current project, then bring its `create-second-brain-prd` skill into `.claude/skills/` in our current working directory so it's available here.
 
