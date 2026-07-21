@@ -111,6 +111,17 @@ cp -r templates/memory your-vault/Memory
 
 The second brain is built on Claude Code and the Claude Agent SDK. No massive framework - just markdown files, Python scripts, and an Obsidian vault.
 
+![Second Brain Architecture](SecondBrainArchitecture.png)
+
+<details>
+<summary><big>🗺️ Complete Workshop Reference (the full walkthrough)</big></summary>
+
+The diagram above is the high-level view. The one below is the exhaustive reference from the full workshop - it expands every subsystem into its own flow: the 3-layer security pipeline, the memory-search pipeline (chunk → embed → index → hybrid search), the heartbeat loop, vault sync, and the local vs. VPS infrastructure split.
+
+![Second Brain Architecture - Complete Workshop Reference](SecondBrainArchitecture-Full.png)
+
+</details>
+
 ```
 Memory Layer (center of everything)
     BOOTSTRAP.md - First-run onboarding wizard (writes SOUL/USER, then self-deletes)
