@@ -22,18 +22,11 @@ The generated PRD gives you (or your coding agent) a step-by-step blueprint for 
 
 ### 1. Install the Skill
 
-Copy the `.claude/skills/create-second-brain-prd/` directory into your project:
+No manual commands. From inside your own project, ask your coding agent (Claude Code) to fetch the skill for you - just paste this prompt:
 
-```bash
-# Clone this repo
-git clone https://github.com/coleam00/second-brain-summit.git
+> Clone https://github.com/coleam00/second-brain-summit into a folder right next to our current project, then bring its `create-second-brain-prd` skill into `.claude/skills/` in our current working directory so it's available here.
 
-# Copy the skill into your project
-cp -r second-brain-summit/.claude/skills/create-second-brain-prd \
-      your-project/.claude/skills/create-second-brain-prd
-```
-
-Or just copy the `.claude/` folder from this repo into an existing project.
+The agent clones the repo alongside your project and drops the skill into `.claude/skills/create-second-brain-prd/`. That's the whole install.
 
 ### 2. Fill Out the Requirements Template
 
@@ -161,10 +154,3 @@ Your choice in the requirements template shapes the entire system:
 | **Advisor** | Drafts emails/messages for your review. Tracks habits with suggestions. |
 | **Assistant** | Auto-organizes files, auto-logs decisions. Asks for anything external. |
 | **Partner** | Sends low-risk messages, completes routine tasks. Asks only for irreversible actions. |
-
-## Learn More
-
-- **Conference session:** [ODSC Personal AI Agents Summit 2026](https://odsc.ai/) — where this starter kit was introduced
-- **Full 4-hour workshop:** Join the [Dynamous community](https://dynamous.ai) for the complete hands-on build covering every module from scratch
-- **Claude Agent SDK:** [Documentation](https://docs.anthropic.com/en/docs/agents-and-tools/claude-code/sdk)
-- **Obsidian:** [obsidian.md](https://obsidian.md)
